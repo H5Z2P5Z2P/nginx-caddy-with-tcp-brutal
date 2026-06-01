@@ -1,0 +1,7 @@
+*.o
+*.so
+*.test
+caddy/caddy
+objs/
+Makefile
+dist/

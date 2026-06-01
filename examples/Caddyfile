@@ -1,0 +1,15 @@
+{
+    servers {
+        listener_wrappers {
+            tcp_brutal {
+                rate 100mbps
+                cwnd_gain 15
+            }
+            tls
+        }
+    }
+}
+
+example.com {
+    reverse_proxy 127.0.0.1:8080
+}

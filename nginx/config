@@ -10,7 +10,7 @@ if test -n "$ngx_module_link"; then
         . auto/module
     fi
 
-    if test "$STREAM" = YES; then
+    if test "$STREAM" = YES || test "$STREAM" = DYNAMIC; then
         ngx_module_type=STREAM
         ngx_module_name=ngx_stream_tcp_brutal_module
         ngx_module_srcs="$ngx_tcp_brutal_src_dir/ngx_stream_tcp_brutal_module.c"
